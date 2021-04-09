@@ -10,3 +10,6 @@ Your terminal or color scheme is likely incompatible with a highlighted cursor, 
 **powerline-shell isn't working!**
 
 Ensure you are using the right version of powerline-shell: https://github.com/b-ryan/powerline-shell
+
+**I'm getting Xorg errors!**
+I'm currently using an NVIDIA Optimus laptop, so if you do not have NVIDIA with Optimus enabled, delete `10-nvidia-drm-outputclass.conf`.
